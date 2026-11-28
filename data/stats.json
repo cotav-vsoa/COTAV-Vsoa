@@ -1,11 +1,18 @@
 {
   "1282428": {
-    "hours": "867h 2m",
-    "last": "TRUENO1 · 22 de nov de 2026",
+    "hours": "867h 13m",
+    "last": "TOMCAT1 · 28 de nov de 2026",
     "lastDetail": "",
     "airport": "SARI",
     "aircraft": "B762",
     "lastFlights": [
+      {
+        "callsign": "TOMCAT1",
+        "aircraft": "F14",
+        "route": "SAVV → SAVV",
+        "date": "28 de nov de 2026",
+        "remark": "DOF/261128 RMK/VSOA/COTAVIRTUAL.COM.AR RMK/GAUCHO2026 /V/ /V/"
+      },
       {
         "callsign": "TRUENO1",
         "aircraft": "E3",
@@ -68,13 +75,6 @@
         "route": "LIRS → LIRS",
         "date": "24 de oct de 2026",
         "remark": "DOF/261024 REG/MM7331 RMK/OPR/AERONAUTICA MILITARE VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
-      },
-      {
-        "callsign": "IAM1428",
-        "aircraft": "B762",
-        "route": "BGTL → BIKF",
-        "date": "20 de oct de 2026",
-        "remark": "DOF/261020 REG/MM62228 ORGN/LIRE RMK/OPR/ITALIAN AIRFORCE STS/STATE VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
       }
     ]
   },
@@ -116,12 +116,19 @@
     ]
   },
   "1502178": {
-    "hours": "2903h 39m",
-    "last": "DRAGON · 25 de nov de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">ZZZZ</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">ZZZZ</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">F16</span>",
+    "hours": "2908h 37m",
+    "last": "FAG230 · 28 de nov de 2026",
+    "lastDetail": "",
     "airport": "SAEZ",
     "aircraft": "FA8X",
     "lastFlights": [
+      {
+        "callsign": "FAG230",
+        "aircraft": "FA8X",
+        "route": "SABE → SABE",
+        "date": "28 de nov de 2026",
+        "remark": "PBN/A1B2C2D2L1O2O3S2 DOF/261128 REG/N508SB EET/SUEO0008 SAEF0010 SAVF0112 SAEF0205 SAMF0236 SAMF0334 SAEF0430 3249S06147W0450 SACF0456 SAEF0458 SACF0506 SAEF0509 OPR/FAG PER/C RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/COTAVIRTUAL.COM.AR RMK/GAUCHO2026 /V/"
+      },
       {
         "callsign": "DRAGON",
         "aircraft": "B737",
