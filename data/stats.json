@@ -1,11 +1,25 @@
 {
   "1282428": {
-    "hours": "867h 13m",
-    "last": "TOMCAT1 · 28 de nov de 2026",
+    "hours": "867h 48m",
+    "last": "WOLF12 · 02 de dic de 2026",
     "lastDetail": "",
     "airport": "SARI",
     "aircraft": "B762",
     "lastFlights": [
+      {
+        "callsign": "WOLF12",
+        "aircraft": "HAR",
+        "route": "LIBG → LIBG",
+        "date": "02 de dic de 2026",
+        "remark": "DOF/261202 REG/MM7220 RMK/OPR/ITALIAN NAVY VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
+      },
+      {
+        "callsign": "WOLF11",
+        "aircraft": "HAR",
+        "route": "LIBG → LIBG",
+        "date": "02 de dic de 2026",
+        "remark": "DOF/261202 REG/MM7220 RMK/OPR/ITALIAN NAVY VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
+      },
       {
         "callsign": "TOMCAT1",
         "aircraft": "F14",
@@ -61,20 +75,6 @@
         "route": "LICT → LIED",
         "date": "30 de oct de 2026",
         "remark": "DOF/261030 REG/MM7331 RMK/OPR/AERONAUTICA MILITARE VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
-      },
-      {
-        "callsign": "IAM1428",
-        "aircraft": "B762",
-        "route": "BIKF → LIRE",
-        "date": "26 de oct de 2026",
-        "remark": "DOF/261026 REG/MM62228 ORGN/LIRE RMK/STS/STATE OPR/AERONAUTICA MILITARE ITALIANA VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
-      },
-      {
-        "callsign": "LEO11",
-        "aircraft": "EUFI",
-        "route": "LIRS → LIRS",
-        "date": "24 de oct de 2026",
-        "remark": "DOF/261024 REG/MM7331 RMK/OPR/AERONAUTICA MILITARE VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
       }
     ]
   },
