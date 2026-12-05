@@ -606,12 +606,19 @@
     ]
   },
   "2005108": {
-    "hours": "58h 45m",
-    "last": "CONDOR1 · 26 de nov de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SADP</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SAOC</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">F16</span>",
+    "hours": "60h 5m",
+    "last": "TANGO · 05 de dic de 2026",
+    "lastDetail": "",
     "airport": "SADP",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "TANGO",
+        "aircraft": "B737",
+        "route": "SAOR → SADP",
+        "date": "05 de dic de 2026",
+        "remark": "DOF/261205 REG/T-99 OPR/ARGENTINA AIR FORCE RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA FFLT/TANGO-HALCON FFLTEND VSOA/FAAV.COM.AR /V/"
+      },
       {
         "callsign": "CONDOR1",
         "aircraft": "F16",
