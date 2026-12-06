@@ -1,11 +1,25 @@
 {
   "1282428": {
-    "hours": "868h 4m",
-    "last": "WOLF02 · 05 de dic de 2026",
-    "lastDetail": "",
+    "hours": "869h 19m",
+    "last": "MMI7207 · 06 de dic de 2026",
+    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">LIRS</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">EGHQ</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">HAR</span>",
     "airport": "LIBG",
     "aircraft": "B762",
     "lastFlights": [
+      {
+        "callsign": "MMI7207",
+        "aircraft": "HAR",
+        "route": "LIRS → EGHQ",
+        "date": "06 de dic de 2026",
+        "remark": "DOF/261206 REG/MM7207 RMK/STS/STATE OPR/ITALIAN NAVY VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
+      },
+      {
+        "callsign": "MMI7207",
+        "aircraft": "HAR",
+        "route": "LIBG → EGHQ",
+        "date": "06 de dic de 2026",
+        "remark": "DOF/261205 REG/MM7207 RMK/DOF/261206 OPR/ITALIAN NAVY RMK/STS/STATE VSOA/VIRTUAL-AGGRESSORS.COM/V/ /V/"
+      },
       {
         "callsign": "WOLF12",
         "aircraft": "HAR",
@@ -61,20 +75,6 @@
         "route": "SAZS → SAZS",
         "date": "02 de nov de 2026",
         "remark": "DOF/261101 REG/H93 RMK/DOF/261102 RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/COTAVIRTUAL.COM.AR /V/ /V/"
-      },
-      {
-        "callsign": "CONDOR2",
-        "aircraft": "C130",
-        "route": "SAZS → SAZS",
-        "date": "02 de nov de 2026",
-        "remark": "DOF/261101 RMK/DOF/261101 REG/TC-61 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/COTAVIRTUAL.COM.AR /V/ /V/"
-      },
-      {
-        "callsign": "GRAPP32",
-        "aircraft": "EUFI",
-        "route": "LICT → LIED",
-        "date": "30 de oct de 2026",
-        "remark": "DOF/261030 REG/MM7331 RMK/OPR/AERONAUTICA MILITARE VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
       }
     ]
   },
