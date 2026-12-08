@@ -1,8 +1,8 @@
 {
   "1282428": {
-    "hours": "870h 11m",
-    "last": "CONDR11 · 07 de dic de 2026",
-    "lastDetail": "",
+    "hours": "872h 8m",
+    "last": "IAM1430 · 08 de dic de 2026",
+    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">LIBG</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">EGPK</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">B762</span>",
     "airport": "LIBG",
     "aircraft": "B762",
     "lastFlights": [
@@ -606,8 +606,8 @@
     ]
   },
   "2005108": {
-    "hours": "60h 5m",
-    "last": "TANGO · 05 de dic de 2026",
+    "hours": "62h 48m",
+    "last": "EBR006 · 08 de dic de 2026",
     "lastDetail": "",
     "airport": "SADP",
     "aircraft": "F16",
@@ -646,27 +646,6 @@
         "route": "SAOR → SAOR",
         "date": "28 de oct de 2026",
         "remark": "DOF/261028 REG/C-927 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "FAG255",
-        "aircraft": "SIRA",
-        "route": "SACE → SACE",
-        "date": "23 de oct de 2026",
-        "remark": "DOF/261023 REG/E-551 OPR/ARGENTINA AIR FORCE RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "FAG255",
-        "aircraft": "E135",
-        "route": "SADP → SACO",
-        "date": "22 de oct de 2026",
-        "remark": "DOF/261022 REG/T-95 OPR/ARGENTINA AIR FORCE RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "FAG255",
-        "aircraft": "UH1",
-        "route": "SARI → SARI",
-        "date": "22 de oct de 2026",
-        "remark": "DOF/261022 REG/AE-445 OPR/ARGENTINA AIR FORCE RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/FAAV.COM.AR /V/"
       }
     ]
   }
