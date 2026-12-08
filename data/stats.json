@@ -1,11 +1,18 @@
 {
   "1282428": {
-    "hours": "869h 19m",
-    "last": "MMI7207 · 06 de dic de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">LIRS</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">EGHQ</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">HAR</span>",
+    "hours": "870h 11m",
+    "last": "CONDR11 · 07 de dic de 2026",
+    "lastDetail": "",
     "airport": "LIBG",
     "aircraft": "B762",
     "lastFlights": [
+      {
+        "callsign": "CONDR11",
+        "aircraft": "F16",
+        "route": "SAME → SAME",
+        "date": "07 de dic de 2026",
+        "remark": "DOF/261207 REG/M-1020 RMK/STS/STATE STS/MARSA FFLT CONDR11-12 FFLTEND VSOA/WWW.COTAVIRTUAL.COM.AR/ /V/"
+      },
       {
         "callsign": "MMI7207",
         "aircraft": "HAR",
@@ -68,13 +75,6 @@
         "route": "LIPA → LIPA",
         "date": "22 de nov de 2026",
         "remark": "DOF/261122 RMK/VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
-      },
-      {
-        "callsign": "PUMA",
-        "aircraft": "H47",
-        "route": "SAZS → SAZS",
-        "date": "02 de nov de 2026",
-        "remark": "DOF/261101 REG/H93 RMK/DOF/261102 RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/COTAVIRTUAL.COM.AR /V/ /V/"
       }
     ]
   },
@@ -376,12 +376,19 @@
     ]
   },
   "1712199": {
-    "hours": "353h 11m",
-    "last": "DAGGER · 25 de nov de 2026",
+    "hours": "354h 4m",
+    "last": "CONDR12 · 07 de dic de 2026",
     "lastDetail": "",
     "airport": "SAOC",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "CONDR12",
+        "aircraft": "F16",
+        "route": "SAME → SAME",
+        "date": "07 de dic de 2026",
+        "remark": "DOF/261207 REG/M-1018 OPR/FAG RMK/STS/STATE STS/MARSA FFLT CONDR11-12 FFLTEND VSOA/WWW.COTAVIRTUAL.COM.AR/ /V/ /V/"
+      },
       {
         "callsign": "DAGGER",
         "aircraft": "LJ35",
@@ -444,13 +451,6 @@
         "route": "GCLP → SBNT",
         "date": "03 de oct de 2026",
         "remark": "DOF/261003 REG/M-1002 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/MARSA FFLT/CONDR11-CONDR13 FFLTEND RMK/COTAVIRTUAL.COM.AR /V/"
-      },
-      {
-        "callsign": "CONDR15",
-        "aircraft": "F16",
-        "route": "LEZG → GCLP",
-        "date": "25 de sept de 2026",
-        "remark": "DOF/260925 REG/M-1002 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/MARSA FFLT/CONDR11-CONDR16 FFLTEND VSOA/COTAVIRTUAL.COM.AR /V/"
       }
     ]
   },
