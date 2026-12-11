@@ -606,12 +606,19 @@
     ]
   },
   "2005108": {
-    "hours": "62h 51m",
-    "last": "EBR006 · 09 de dic de 2026",
-    "lastDetail": "",
+    "hours": "64h 4m",
+    "last": "HALCON2 · 11 de dic de 2026",
+    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SAOR</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SAOR</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">A4</span>",
     "airport": "SADP",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "HALCON2",
+        "aircraft": "A4",
+        "route": "SAOR → SAOR",
+        "date": "11 de dic de 2026",
+        "remark": "DOF/261211 REG/C-926 OPR/ARGENTINA AIR FORCE RMK/STS/STATE STS/MARSA LCZ-RYD/FL180 FFLT/HALCON1-2 FFLTEND STAYINFO/PRACTICAS DE TIRO VSOA/FAAV.COM.AR /V/"
+      },
       {
         "callsign": "TANGO",
         "aircraft": "B737",
@@ -639,13 +646,6 @@
         "route": "SADP → SAME",
         "date": "30 de oct de 2026",
         "remark": "DOF/261030 REG/TC-64 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "HALCON",
-        "aircraft": "A4",
-        "route": "SAOR → SAOR",
-        "date": "28 de oct de 2026",
-        "remark": "DOF/261028 REG/C-927 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/FAAV.COM.AR /V/"
       }
     ]
   }
