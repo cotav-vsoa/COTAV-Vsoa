@@ -116,9 +116,9 @@
     ]
   },
   "1502178": {
-    "hours": "2908h 39m",
-    "last": "LVKLH · 09 de dic de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SUMU</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SADF</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">GLF5</span>",
+    "hours": "2910h 53m",
+    "last": "ARG1770 · 14 de dic de 2026",
+    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SABE</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SARI</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">B738</span>",
     "airport": "SAEZ",
     "aircraft": "FA8X",
     "lastFlights": [
@@ -300,80 +300,9 @@
     "hours": "90h 16m",
     "last": "CHANCHA · 06 de feb de 2026",
     "lastDetail": "",
-    "airport": "SADP",
-    "aircraft": "C130",
-    "lastFlights": [
-      {
-        "callsign": "MAMUT4",
-        "aircraft": "C130",
-        "route": "SAZT → SAZT",
-        "date": "13 de dic de 2025",
-        "remark": "DOF/251213 RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA FFLT/MAMUT1-5 FFLTEND VSOA/FAAV.COM.AR RMK/DESPEDIDA MIRAGE /V/"
-      },
-      {
-        "callsign": "FAG229",
-        "aircraft": "C130",
-        "route": "SBRJ → SBSG",
-        "date": "14 de nov de 2025",
-        "remark": "DOF/251114 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE  RMK/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "FAG229",
-        "aircraft": "C130",
-        "route": "SADP → SBRJ",
-        "date": "11 de nov de 2025",
-        "remark": "DOF/251111 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA RMK/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "TITOS15",
-        "aircraft": "MIR2",
-        "route": "KHMN → KHMN",
-        "date": "27 de sept de 2025",
-        "remark": "DOF/250927 RMK/ARGENTINA AIR FORCE RMK/FAAV.COM.AR OPERATION ROLLING THUNDER /V/"
-      },
-      {
-        "callsign": "FAG229",
-        "aircraft": "C130",
-        "route": "SADP → SAAP",
-        "date": "14 de sept de 2025",
-        "remark": "DOF/250914 OPR/FAG RMK/WWW.FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "FAG229",
-        "aircraft": "RJH1",
-        "route": "SABE → SAZM",
-        "date": "06 de sept de 2025",
-        "remark": "DOF/250906 OPR/FAG RMK/WWW.FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "DELTA3",
-        "aircraft": "MIR2",
-        "route": "SBAN → SBAN",
-        "date": "31 de ago de 2025",
-        "remark": "DOF/250831 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE  STS/MARSA RMK/OPEIND2025 VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "CUERVO",
-        "aircraft": "C130",
-        "route": "SBAN → SBAN",
-        "date": "31 de ago de 2025",
-        "remark": "DOF/250831 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE  STS/MARSA RMK/OPEIND2025 VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "CUERVO",
-        "aircraft": "MIR2",
-        "route": "SARI → SARI",
-        "date": "30 de ago de 2025",
-        "remark": "DOF/250830 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE  STS/MARSA RMK/FERRY OPEIND2025 VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "DELTA3",
-        "aircraft": "MIR2",
-        "route": "SAOC → SARI",
-        "date": "23 de ago de 2025",
-        "remark": "DOF/250823 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA FFLT/DELTA-3 FFLTEND RMK/FAAV.COM.AR /V/"
-      }
-    ]
+    "airport": "—",
+    "aircraft": "—",
+    "lastFlights": []
   },
   "1712199": {
     "hours": "354h 4m",
@@ -606,9 +535,9 @@
     ]
   },
   "2005108": {
-    "hours": "64h 4m",
-    "last": "HALCON2 · 11 de dic de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SAOR</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SAOR</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">A4</span>",
+    "hours": "67h 14m",
+    "last": "EBR002 · 15 de dic de 2026",
+    "lastDetail": "",
     "airport": "SADP",
     "aircraft": "F16",
     "lastFlights": [
@@ -639,13 +568,6 @@
         "route": "SUMU → SABE",
         "date": "10 de nov de 2026",
         "remark": "DOF/261110 REG/LV-KKD OPR/ARGENTINA AIR FORCE RMK/STS/STATE STS/MARSA TRASLADO PAPA VSOA/FAAV.COM.AR /V/"
-      },
-      {
-        "callsign": "FAG255",
-        "aircraft": "C130",
-        "route": "SADP → SAME",
-        "date": "30 de oct de 2026",
-        "remark": "DOF/261030 REG/TC-64 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/FAAV.COM.AR /V/"
       }
     ]
   }
