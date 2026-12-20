@@ -305,12 +305,19 @@
     "lastFlights": []
   },
   "1712199": {
-    "hours": "354h 4m",
-    "last": "CONDR12 · 07 de dic de 2026",
+    "hours": "355h 23m",
+    "last": "FAG460 · 20 de dic de 2026",
     "lastDetail": "",
     "airport": "SAOC",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "FAG460",
+        "aircraft": "SF34",
+        "route": "SAVC → SAWP",
+        "date": "20 de dic de 2026",
+        "remark": "PBN/D2 DOF/261220 REG/T34 OPR/FAG PER/C RMK/OPR/ARGENTINA AIR FORCE STS/STATE VSOA/COTAVIRTUAL.COM.AR /V/"
+      },
       {
         "callsign": "CONDR12",
         "aircraft": "F16",
@@ -373,13 +380,6 @@
         "route": "SARI → SARI",
         "date": "17 de oct de 2026",
         "remark": "DOF/261017 OPR/AE RMK/RMK/VSOA/COTAVIRTUAL.COM.AR /V/"
-      },
-      {
-        "callsign": "CONDR11",
-        "aircraft": "F16",
-        "route": "GCLP → SBNT",
-        "date": "03 de oct de 2026",
-        "remark": "DOF/261003 REG/M-1002 OPR/FAG RMK/OPR/ARGENTINA AIR FORCE STS/MARSA FFLT/CONDR11-CONDR13 FFLTEND RMK/COTAVIRTUAL.COM.AR /V/"
       }
     ]
   },
