@@ -535,12 +535,19 @@
     ]
   },
   "2005108": {
-    "hours": "67h 17m",
-    "last": "EBR002 · 16 de dic de 2026",
+    "hours": "67h 33m",
+    "last": "FLASH · 21 de dic de 2026",
     "lastDetail": "",
     "airport": "SADP",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "FLASH",
+        "aircraft": "IA63",
+        "route": "SADP → SACE",
+        "date": "21 de dic de 2026",
+        "remark": "DOF/261221 REG/EX-03 RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/FAAV.COM.AR /V/"
+      },
       {
         "callsign": "HALCON2",
         "aircraft": "A4",
