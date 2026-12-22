@@ -218,12 +218,19 @@
     ]
   },
   "1665183": {
-    "hours": "165h 33m",
-    "last": "CONDOR2 · 22 de nov de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SAME</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SAMM</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">F16</span>",
+    "hours": "166h 35m",
+    "last": "CONDOR · 22 de dic de 2026",
+    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">SAZB</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">SAWH</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">F16</span>",
     "airport": "SAZT",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "CONDOR",
+        "aircraft": "F16",
+        "route": "SAZB → SAWH",
+        "date": "22 de dic de 2026",
+        "remark": "OPR/ARGENTINA AIR FORCE VSOA/COTAVIRTUAL.COM.AR  /V/ SEL/AHJL"
+      },
       {
         "callsign": "CONDOR2",
         "aircraft": "F16",
@@ -286,13 +293,6 @@
         "route": "SAZT → SAWG",
         "date": "18 de ene de 2026",
         "remark": "OPR/ARGENTINA AIR FORCE  FFLT/DELTA FFLTEND VSOA/FAAV.COM.AR /V/ SEL/AHJL"
-      },
-      {
-        "callsign": "PUCARA",
-        "aircraft": "MIRA",
-        "route": "SAZT → SAZT",
-        "date": "14 de dic de 2025",
-        "remark": "OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA FFLT/PUCARA1-3 FFLTEND VSOA/FAAV.COM.AR RMK/DESPEDIDA MIRAGE /V/ SEL/AHJL"
       }
     ]
   },
