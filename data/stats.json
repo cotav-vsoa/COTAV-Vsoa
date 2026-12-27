@@ -1,11 +1,18 @@
 {
   "1282428": {
-    "hours": "872h 8m",
-    "last": "IAM1430 · 08 de dic de 2026",
-    "lastDetail": "<span style=\"color:var(--blue-light);font-weight:400;\">LIBG</span> <span style=\"color:var(--muted);font-size:10px;\">→</span> <span style=\"color:var(--blue-light);font-weight:400;\">EGPK</span> <span style=\"color:var(--muted);font-size:10px;\">·</span> <span style=\"color:var(--blue-light);font-weight:400;\">B762</span>",
+    "hours": "873h 6m",
+    "last": "WOLF11 · 27 de dic de 2026",
+    "lastDetail": "",
     "airport": "LIBG",
     "aircraft": "B762",
     "lastFlights": [
+      {
+        "callsign": "WOLF11",
+        "aircraft": "HAR",
+        "route": "LIRS → LIBG",
+        "date": "27 de dic de 2026",
+        "remark": "DOF/261227 REG/MM7207 RMK/OPR/ITALIAN NAVY VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
+      },
       {
         "callsign": "CONDR11",
         "aircraft": "F16",
@@ -68,13 +75,6 @@
         "route": "SADO → SAZT",
         "date": "22 de nov de 2026",
         "remark": "DOF/261122 RMK/OPR/AVIACION DE EJERCITO STS/STATE VSOA/WWW.COTAVIRTUAL.COM.AR/ /V/"
-      },
-      {
-        "callsign": "JOLLY11",
-        "aircraft": "H60",
-        "route": "LIPA → LIPA",
-        "date": "22 de nov de 2026",
-        "remark": "DOF/261122 RMK/VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
       }
     ]
   },
