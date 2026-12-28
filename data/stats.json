@@ -139,12 +139,19 @@
     ]
   },
   "1562806": {
-    "hours": "483h 11m",
-    "last": "FAG212 · 25 de nov de 2026",
+    "hours": "484h 43m",
+    "last": "ARG01 · 28 de dic de 2026",
     "lastDetail": "",
     "airport": "SAVC",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "ARG01",
+        "aircraft": "B752",
+        "route": "SABE → SAWC",
+        "date": "28 de dic de 2026",
+        "remark": "PBN/A1B1C1D1L1O1S2 DAT/1FANS2PDC SUR/260B RSP180 DOF/261228 REG/ARG01 EET/SAVF0055 SEL/GRHL CODE/E200DD OPR/PRESIDENCIA DE LA NACION ARGENTINA PER/C RVR/50 RMK/OPR/PRESIDENCIA DE LA NACION ARGENTINA STS/STATE STS/MARSA VSOA/COTAVIRTUAL.COM.AR /V/"
+      },
       {
         "callsign": "FAG212",
         "aircraft": "B737",
@@ -207,13 +214,6 @@
         "route": "SADP → SAVC",
         "date": "23 de oct de 2026",
         "remark": "PBN/A1B2 DOF/261023 REG/VR21 EET/SAVF0050 OPR/FAG PER/C RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/COTAVIRTUAL.COM.AR /V/"
-      },
-      {
-        "callsign": "CONDR12",
-        "aircraft": "F16",
-        "route": "SAOC → SAOC",
-        "date": "17 de oct de 2026",
-        "remark": "DOF/261017 REG/M-1018 OPR/FAG RMK/VSOA/COTAVIRTUAL.COM.AR /V/"
       }
     ]
   },
