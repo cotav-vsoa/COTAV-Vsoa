@@ -1,11 +1,18 @@
 {
   "1282428": {
-    "hours": "873h 6m",
-    "last": "WOLF11 · 27 de dic de 2026",
+    "hours": "874h 32m",
+    "last": "N571MA · 28 de dic de 2026",
     "lastDetail": "",
     "airport": "LIBG",
     "aircraft": "B762",
     "lastFlights": [
+      {
+        "callsign": "N571MA",
+        "aircraft": "K35R",
+        "route": "HECA → LGSA",
+        "date": "28 de dic de 2026",
+        "remark": "DOF/261228 RMK/VSOA/VIRTUAL-AGGRESSORS.COM/ /V/"
+      },
       {
         "callsign": "WOLF11",
         "aircraft": "HAR",
@@ -68,13 +75,6 @@
         "route": "SAME → SAME",
         "date": "22 de nov de 2026",
         "remark": "DOF/261122 RMK/STS/STATE OPR/NATO AEW SQN VSOA/COTAVIRTUAL.COM.AR RMK/GAUCHO2026 /V/"
-      },
-      {
-        "callsign": "AE046",
-        "aircraft": "DA62",
-        "route": "SADO → SAZT",
-        "date": "22 de nov de 2026",
-        "remark": "DOF/261122 RMK/OPR/AVIACION DE EJERCITO STS/STATE VSOA/WWW.COTAVIRTUAL.COM.AR/ /V/"
       }
     ]
   },
