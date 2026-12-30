@@ -535,12 +535,26 @@
     ]
   },
   "2005108": {
-    "hours": "67h 33m",
-    "last": "FLASH · 21 de dic de 2026",
+    "hours": "67h 54m",
+    "last": "FLASH · 30 de dic de 2026",
     "lastDetail": "",
     "airport": "SADP",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "FLASH",
+        "aircraft": "TEX2",
+        "route": "SAWH → SAWH",
+        "date": "30 de dic de 2026",
+        "remark": "DOF/261230 REG/E-310 OPR/ARGENTINA AIR FORCE RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/FAAV.COM.AR /V/"
+      },
+      {
+        "callsign": "FLASH",
+        "aircraft": "TEX2",
+        "route": "SAVC → SAVC",
+        "date": "30 de dic de 2026",
+        "remark": "DOF/261230 REG/E-310 RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/FAAV.COM.AR /V/"
+      },
       {
         "callsign": "FLASH",
         "aircraft": "IA63",
