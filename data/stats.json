@@ -535,12 +535,19 @@
     ]
   },
   "2005108": {
-    "hours": "68h 0m",
-    "last": "FLASH · 31 de dic de 2026",
+    "hours": "68h 1m",
+    "last": "FLASH · 01 de ene de 2027",
     "lastDetail": "",
-    "airport": "SADP",
+    "airport": "SACE",
     "aircraft": "F16",
     "lastFlights": [
+      {
+        "callsign": "FLASH",
+        "aircraft": "SF34",
+        "route": "SACE → SACE",
+        "date": "01 de ene de 2027",
+        "remark": "DOF/270101 RMK/OPR/ARGENTINA AIR FORCE STS/STATE STS/MARSA VSOA/FAAV.COM.AR /V/"
+      },
       {
         "callsign": "FLASH",
         "aircraft": "C130",
